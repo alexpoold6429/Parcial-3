@@ -1,0 +1,6 @@
+{
+  "notas": [
+    { "id": "1", "titulo": "Entregar proyecto", "contenido": "Subir el repositorio antes del viernes.", "categoria": "urgente" },
+    { "id": "2", "titulo": "Idea de app", "contenido": "Un recordatorio de agua con notificaciones.", "categoria": "ideas" }
+  ]
+}

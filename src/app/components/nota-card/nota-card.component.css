@@ -1,0 +1,12 @@
+.card { padding: 1rem 1.1rem; border-radius: 10px; border-left: 6px solid var(--borde); background: var(--fondo); color: #1d1d1b; display: flex; flex-direction: column; gap: .5rem; height: 100%; }
+header { display: flex; justify-content: space-between; align-items: flex-start; gap: .5rem; }
+h3 { margin: 0; font-size: 1.05rem; }
+p { margin: 0; white-space: pre-wrap; flex: 1; }
+.etiqueta { font-size: .8rem; font-weight: 600; color: var(--borde); }
+button { align-self: flex-end; font: inherit; font-size: .85rem; background: none; border: 0; color: #5a5a55; text-decoration: underline; cursor: pointer; }
+
+/* Colores por categoría */
+.cat-trabajo  { --borde: #1f4e79; --fondo: #e6eef6; }
+.cat-personal { --borde: #2e7d4f; --fondo: #e4f2ea; }
+.cat-ideas    { --borde: #b7791f; --fondo: #fbf0d9; }
+.cat-urgente  { --borde: #b42318; --fondo: #fbe7e4; }

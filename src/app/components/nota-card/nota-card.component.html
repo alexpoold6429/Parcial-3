@@ -1,0 +1,9 @@
+<!-- Clases dinámicas según categoría: trabajo, personal, ideas, urgente -->
+<article class="card" [ngClass]="'cat-' + nota.categoria">
+  <header>
+    <h3>{{ nota.titulo }}</h3>
+    <span class="etiqueta">{{ nota.categoria | titlecase }}</span>
+  </header>
+  <p>{{ nota.contenido }}</p>
+  <button type="button" (click)="eliminar.emit(nota.id)" aria-label="Eliminar nota">Eliminar</button>
+</article>

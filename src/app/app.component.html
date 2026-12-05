@@ -1,0 +1,16 @@
+<main class="contenedor">
+  <h1>Administrador de notas</h1>
+
+  <app-nota-form (crear)="agregar($event)"></app-nota-form>
+
+  <p class="error" *ngIf="error">{{ error }}</p>
+  <p class="vacio" *ngIf="!error && notas.length === 0">No hay notas todavía. Crea la primera arriba.</p>
+
+  <section class="grid">
+    <app-nota-card
+      *ngFor="let nota of notas; trackBy: trackPorId"
+      [nota]="nota"
+      (eliminar)="eliminar($event)"
+    ></app-nota-card>
+  </section>
+</main>

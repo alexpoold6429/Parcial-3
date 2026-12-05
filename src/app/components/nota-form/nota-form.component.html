@@ -1,0 +1,11 @@
+<form class="form" (ngSubmit)="guardar()" #f="ngForm">
+  <input name="titulo" [(ngModel)]="titulo" placeholder="Título" required maxlength="60" />
+  <textarea name="contenido" [(ngModel)]="contenido" placeholder="Escribe tu nota…" rows="4" required></textarea>
+
+  <div class="fila">
+    <select name="categoria" [(ngModel)]="categoria">
+      <option *ngFor="let c of categorias" [value]="c">{{ c }}</option>
+    </select>
+    <button type="submit" [disabled]="f.invalid">Guardar nota</button>
+  </div>
+</form>
